@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+temp.pdf
+*.faiss
+*.pkl
+.idea/
